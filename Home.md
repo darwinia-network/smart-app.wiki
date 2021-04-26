@@ -1,3 +1,3 @@
-Welcome to the Darwinia Amart App wiki!
+Welcome to the Darwinia Smart App wiki!
 
 Comming soon...
